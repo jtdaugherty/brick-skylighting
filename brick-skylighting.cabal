@@ -37,7 +37,7 @@ library
   build-depends:       base <= 5,
                        brick >= 1.0,
                        vty >= 5.23.1,
-                       skylighting-core >= 0.7,
+                       skylighting-core >= 0.7 && < 0.16,
                        text,
                        containers
 
